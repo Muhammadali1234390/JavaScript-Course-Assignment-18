@@ -1,0 +1,86 @@
+body {
+    background-color: darkslateblue;
+}
+
+.buttons {
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: blueviolet;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    cursor: pointer;
+        transition: background-color 0.3s ease; /* smooth color change */
+}
+    .buttons:hover{
+    background-color: rgb(95, 35, 145); /* hover pe different color */
+    cursor: pointer;
+    }
+.buttons:active {
+    background-color: rgb(45, 7, 70); /* click karte waqt ka color */
+    
+}
+.buttonsd{
+        padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: blueviolet;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+cursor: pointer;
+        transition: background-color 0.3s ease; /* smooth color change */
+}
+    .buttonsd:hover{
+    background-color: rgb(95, 35, 145); /* hover pe different color */
+    cursor: pointer;
+    }
+.buttonsd:active {
+    background-color: rgb(45, 7, 70); /* click karte waqt ka color */
+    
+}
+div.screen {
+    background-color: white;
+    border-radius: 5px;
+    width: 290px; /* apni marzi ka width */
+    height: 60px;
+    margin-bottom: 15px;
+  font-size: 28px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 10px;
+   font-family:Arial, Helvetica, sans-serif;
+}
+.calculator{
+        position: relative; /* absolute positioning enable karne ke liye */
+    margin-right: 250px;
+    margin-left: 250px;
+    border-radius: 15px;
+    background-color: rgb(42, 32, 107);
+    padding-left: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: block; /* flex hata diya taake layout na tootay */
+}
+
+.calculator-body {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px; /* buttons aur text ke beech space */
+    
+}
+
+.introduction {
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+}
+h6{
+    color: white;
+}
